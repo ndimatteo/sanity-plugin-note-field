@@ -2,6 +2,7 @@ import { definePlugin, defineType } from 'sanity'
 
 import NoteInput from './note-input'
 
+/** @public */
 export const noteField = definePlugin(() => {
   return {
     name: 'sanity-plugin-note-field',

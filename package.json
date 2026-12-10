@@ -87,6 +87,7 @@
   },
   "sanityPlugin": {
     "verifyPackage": {
+      "nodeEngine": false,
       "tsconfig": false,
       "scripts": false,
       "eslintImports": false,
