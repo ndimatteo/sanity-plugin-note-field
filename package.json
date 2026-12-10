@@ -1,6 +1,6 @@
 {
   "name": "sanity-plugin-note-field",
-  "version": "3.1.1",
+  "version": "4.0.0",
   "description": "Display inline notes within your schemas",
   "keywords": [
     "sanity",
