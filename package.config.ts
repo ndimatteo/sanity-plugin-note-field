@@ -6,7 +6,7 @@ export default defineConfig({
   runtime: 'browser',
 
   // Remove this block to enable strict export validation
-  extract: {
+  tsdoc: {
     rules: {
       'ae-incompatible-release-tags': 'off',
       'ae-internal-missing-underscore': 'off',
